@@ -2,7 +2,7 @@
 
 # Платёжные ссылки и статусы FreeKassa
 
-В [<kbd>app.py</kbd>](app.py) собран пример на Python с библиотекой `requests`. Начните с функции `main()`, чтобы увидеть, как связаны настройки магазина, создание заказа и проверка его состояния.
+В [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-app-py-f579.svg" alt="app.py" align="middle">](app.py) собран пример на Python с библиотекой `requests`. Начните с функции `main()`, чтобы увидеть, как связаны настройки магазина, создание заказа и проверка его состояния.
 
 ## Два способа начать
 
