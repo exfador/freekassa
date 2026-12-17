@@ -1,5 +1,3 @@
-![FreeKassa · Python](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-freekassa.png)
-
 # Платёжные ссылки и статусы FreeKassa
 
 В [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-app-py-f579.svg" alt="app.py" align="absmiddle">](app.py) собран пример на Python с библиотекой `requests`. Начните с функции `main()`, чтобы увидеть, как связаны настройки магазина, создание заказа и проверка его состояния.
